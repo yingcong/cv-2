@@ -1,6 +1,5 @@
 ---
-# Public metadata verified on 2026-10-12 from https://arxiv.org/abs/2610.11363.
-# Acceptance publicly stated in the arXiv record; final proceedings publication not yet verified.
+# Metadata: https://aclanthology.org/2026.findings-emnlp.1218/ and https://arxiv.org/abs/2610.11363.
 title: 'UniData: Universal Multimodal Instruction Generation Pipeline'
 date: '2026-10-08'
 draft: false
@@ -25,9 +24,11 @@ publication_types:
 - '1'
 abstract: ''
 featured: false
-publication: '*Findings of EMNLP 2026*'
+publication: '*Findings of EMNLP 2026*, pp. 25793–25813'
 url_pdf: https://arxiv.org/pdf/2610.11363
 links:
+- name: Proceedings
+  url: https://aclanthology.org/2026.findings-emnlp.1218/
 - name: arXiv
   url: https://arxiv.org/abs/2610.11363
 ---
