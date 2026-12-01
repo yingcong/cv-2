@@ -25,6 +25,10 @@ Our approach has demonstrated exceptional results in generating diverse and high
 We are proud to announce that this project has been successfully commercialized in collaboration with Quwan Network Technology, and is now available for real-world applications through their platform "趣丸万相".
 
 
+### Real-world use: A digital volunteer at China’s National Games
+
+At the 15th National Games in November 2025, Quwan’s digital volunteer Xiaole (小乐) answered visitor questions in the “全运广州” mini-program. [Reporting republished by Guangzhou’s Tianhe District](https://www.thnet.gov.cn/thdt/mtjj/content/post_10538533.html) identifies Kiss3DGen as one of the technologies behind the system, alongside the MaskGCT speech model.
+
 For more information, please visit our [project page](https://ltt-o.github.io/Kiss3dgen.github.io/).
 
 ---
