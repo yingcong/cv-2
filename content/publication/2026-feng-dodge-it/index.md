@@ -15,6 +15,6 @@ abstract: ''
 featured: false
 publication: '*NeurIPS 2026*'
 links:
-- name: Conference Program
-  url: 'https://nips.cc/Conferences/2026/Schedule?showParentSession=137648#:~:text=Dodge-It'
+- name: OpenReview
+  url: 'https://openreview.net/forum?id=fbIwXVL9bQ'
 ---
