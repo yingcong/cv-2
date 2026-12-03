@@ -8,7 +8,7 @@
   const yearGroups = [...root.querySelectorAll('[data-year-group]')];
   const topicGroups = [...root.querySelectorAll('[data-topic-group]')];
   const topics = new Map(
-    topicGroups.map((group) => [group.dataset.topicGroup, group.querySelector('ul')])
+    topicGroups.map((group) => [group.dataset.topicGroup, group.querySelector('ol')])
   );
   const papers = [...root.querySelectorAll('[data-paper-topic]')]
     .map((node) => ({ node, year: node.parentElement, topic: topics.get(node.dataset.paperTopic) }));
@@ -28,6 +28,12 @@
     });
     for (const jump of topicNav.querySelectorAll('a')) {
       jump.hidden = !root.querySelector(jump.hash)?.querySelector('li');
+    }
+    let start = 1;
+    for (const group of (byTopic ? topicGroups : yearGroups)) {
+      const list = group.querySelector('ol');
+      list.start = start;
+      start += list.children.length;
     }
     yearNav.hidden = byTopic;
     topicNav.hidden = !byTopic;

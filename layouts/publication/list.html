@@ -33,10 +33,11 @@
   </nav>
 
   <div id="publication-groups">
+    {{ $start := 1 }}
     {{ range $years }}
       <section class="publication-archive-group" id="year-{{ .Key }}" aria-labelledby="heading-year-{{ .Key }}" data-year-group>
         <h2 id="heading-year-{{ .Key }}">{{ .Key }}</h2>
-        <ul class="publication-archive-list" role="list">
+        <ol class="publication-archive-list" start="{{ $start }}">
           {{ range .Pages.ByDate.Reverse }}
             {{ $slug := lower (path.Base .File.Dir) }}
             {{ $topic := index $bySlug $slug | default "other" }}
@@ -44,13 +45,14 @@
               {{ partial "publication/archive-citation.html" . }}
             </li>
           {{ end }}
-        </ul>
+        </ol>
+        {{ $start = add $start (len .Pages) }}
       </section>
     {{ end }}
     {{ range $topics }}
       <section class="publication-archive-group" id="topic-{{ .id }}" aria-labelledby="heading-topic-{{ .id }}" data-topic-group="{{ .id }}" hidden>
         <h2 id="heading-topic-{{ .id }}">{{ .label }}</h2>
-        <ul class="publication-archive-list" role="list"></ul>
+        <ol class="publication-archive-list"></ol>
       </section>
     {{ end }}
   </div>
