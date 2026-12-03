@@ -22,4 +22,6 @@ url_pdf: https://arxiv.org/pdf/2607.06306
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2607.06306
+url_code: "https://github.com/chenmancm169/UI2App"
+url_dataset: "https://huggingface.co/datasets/UI2App/UI2App"
 ---

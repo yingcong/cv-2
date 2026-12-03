@@ -24,4 +24,8 @@ url_pdf: https://arxiv.org/pdf/2512.16915
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2512.16915
+- name: Model
+  url: "https://huggingface.co/KlingTeam/StereoPilot"
+url_code: "https://github.com/KlingAIResearch/StereoPilot"
+url_project: "https://hit-perfect.github.io/StereoPilot/"
 ---

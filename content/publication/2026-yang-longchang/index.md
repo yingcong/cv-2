@@ -24,4 +24,6 @@ url_project: https://zhenyangcs.github.io/LongChang-website/
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2610.37649
+- name: Replay Data
+  url: "https://github.com/ZhenYangCS/LongChang-website/releases/tag/replay-data-v1"
 ---

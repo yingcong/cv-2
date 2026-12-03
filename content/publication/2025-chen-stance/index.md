@@ -28,4 +28,5 @@ links:
   url: https://link.springer.com/chapter/10.1007/978-3-032-37258-1_6
 - name: arXiv
   url: https://arxiv.org/abs/2510.14588
+url_dataset: "https://huggingface.co/datasets/zhifeichen097/STANCE_dataset"
 ---

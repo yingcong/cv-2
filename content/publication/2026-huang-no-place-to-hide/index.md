@@ -24,4 +24,6 @@ url_project: https://jethrojames.github.io/VidPair-Halluc/
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2606.31933
+url_code: "https://github.com/JethroJames/VidPair-Halluc"
+url_dataset: "https://huggingface.co/datasets/Jethro37/VidPair-Halluc"
 ---

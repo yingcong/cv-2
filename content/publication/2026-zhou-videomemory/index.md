@@ -25,4 +25,5 @@ url_project: https://hit-perfect.github.io/VideoMemory/
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2601.03655
+url_code: "https://github.com/EnVision-Research/VideoMemory"
 ---

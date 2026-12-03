@@ -36,7 +36,6 @@ abstract: ''
 featured: false
 publication: '*arXiv preprint arXiv:2609.28466*'
 url_pdf: https://arxiv.org/pdf/2609.28466
-url_code: https://github.com/HaroldChen19/Awesome-AR-Video-Memory
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2609.28466

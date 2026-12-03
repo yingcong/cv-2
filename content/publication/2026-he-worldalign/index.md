@@ -23,4 +23,5 @@ url_pdf: https://arxiv.org/pdf/2610.12382
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2610.12382
+url_project: "https://worldalign.github.io/"
 ---

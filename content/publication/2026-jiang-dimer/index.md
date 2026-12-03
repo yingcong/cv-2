@@ -25,4 +25,6 @@ url_pdf: https://openreview.net/pdf?id=fK2pCgoavb
 links:
 - name: Conference Paper
   url: https://iclr.cc/virtual/2026/poster/10008246
+url_code: "https://github.com/lutao2021/DiMeR"
+url_project: "https://lutao2021.github.io/DiMeR_page/"
 ---

@@ -18,4 +18,5 @@ url_pdf: https://arxiv.org/pdf/2605.00663
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2605.00663
+url_project: "https://tenplusgood.github.io/a-harness-page/"
 ---

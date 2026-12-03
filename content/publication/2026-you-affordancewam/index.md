@@ -28,4 +28,6 @@ url_pdf: https://arxiv.org/pdf/2609.22332
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2609.22332
+url_code: "https://github.com/Skywalker-yqz/AffordanceWAM"
+url_project: "https://skywalker-yqz.github.io/AffordanceWAM/"
 ---

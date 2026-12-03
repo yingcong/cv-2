@@ -29,4 +29,5 @@ links:
   url: https://aclanthology.org/2026.emnlp-main.1885/
 - name: arXiv
   url: https://arxiv.org/abs/2606.02388
+url_code: "https://github.com/ColinLu50/Policy-WorldModel-Agent"
 ---

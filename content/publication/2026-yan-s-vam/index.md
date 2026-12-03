@@ -28,4 +28,5 @@ url_project: https://haodong-yan.github.io/S-VAM/
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2603.16195
+url_code: "https://github.com/Haodong-Yan/S-VAM"
 ---

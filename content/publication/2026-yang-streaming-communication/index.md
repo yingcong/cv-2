@@ -24,4 +24,5 @@ links:
   url: https://aclanthology.org/2026.emnlp-main.244/
 - name: arXiv
   url: https://arxiv.org/abs/2606.05158
+url_code: "https://github.com/EnVision-Research/StreamMA"
 ---

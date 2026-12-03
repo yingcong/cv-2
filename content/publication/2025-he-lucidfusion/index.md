@@ -17,6 +17,9 @@ publication_types:
 abstract: ''
 featured: false
 publication: '*Computer Graphics Forum (Pacific Graphics)*'
-url_project: 'https://haohe-v.github.io/LucidFusion/'
+url_project: "https://heye0507.github.io/LucidFusion_page/"
 url_code: 'https://github.com/EnVision-Research/LucidFusion'
+links:
+- name: Model
+  url: "https://huggingface.co/heye0507/LucidFusion"
 ---

@@ -27,4 +27,6 @@ links:
   url: https://papers.neurips.cc/paper_files/paper/2025/hash/3446e07569081f0f8a144e68bfa7afdf-Abstract-Datasets_and_Benchmarks_Track.html
 - name: arXiv
   url: https://arxiv.org/abs/2507.19172
+url_code: "https://github.com/jasontangxf/physdrive-dataset"
+url_dataset: "https://www.kaggle.com/datasets/xiaoyang274/physdrive"
 ---

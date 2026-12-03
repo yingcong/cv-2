@@ -50,7 +50,6 @@ abstract: ''
 featured: false
 publication: '*arXiv preprint arXiv:2609.36012*'
 url_pdf: https://arxiv.org/pdf/2609.36012
-url_code: https://github.com/JethroJames/awesome-robots-icl
 url_project: https://jethrojames.github.io/awesome-robots-icl/
 links:
 - name: arXiv

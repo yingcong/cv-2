@@ -18,4 +18,7 @@ featured: true
 publication: '*Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)* (**Highlight**)'
 url_code: 'https://github.com/g3956/PRM'
 url_project: 'https://wenhangge.github.io/PRM/'
+links:
+- name: Model
+  url: "https://huggingface.co/LTT/PRM"
 ---

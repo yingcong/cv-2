@@ -22,4 +22,6 @@ publication: "*ECCV 2026*"
 links:
 - name: Conference Paper
   url: https://link.springer.com/chapter/10.1007/978-3-032-37577-3_27
+url_code: "https://github.com/OpenHelix-Team/CEED-VLA"
+url_project: "https://irpn-eai.github.io/CEED-VLA/"
 ---

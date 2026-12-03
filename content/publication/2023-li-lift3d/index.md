@@ -38,10 +38,10 @@ publication: '*Proceedings of the IEEE/CVF Conference on Computer Vision and Pat
 #   icon: twitter
 
 url_pdf: "https://arxiv.org/pdf/2304.03526.pdf"
-url_code: "https://len-li.github.io/lift3d-web"
+url_code: "https://github.com/EnVision-Research/Lift3D"
 url_dataset:
 url_poster:
-url_project:
+url_project: "https://len-li.github.io/lift3d-web/"
 url_slides:
 url_source:
 url_video:

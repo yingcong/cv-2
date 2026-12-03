@@ -22,4 +22,7 @@ url_project: https://idea-research.github.io/V-Reflection/
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2604.03307
+- name: Model
+  url: "https://huggingface.co/garlandchou/V-Reflection"
+url_code: "https://github.com/IDEA-Research/V-Reflection"
 ---

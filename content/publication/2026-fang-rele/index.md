@@ -21,4 +21,6 @@ url_pdf: https://arxiv.org/pdf/2601.17399
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2601.17399
+- name: Benchmark
+  url: "https://github.com/jeinlee1991/chinese-llm-benchmark"
 ---

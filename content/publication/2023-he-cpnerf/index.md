@@ -14,5 +14,5 @@ publication_types:
 abstract: ''
 featured: false
 publication: '*Computer Graphics Forum (Pacific Graphics)*'
-url_project: 'https://haohe-v.github.io/CP-NeRF/'
+url_project: "https://heye0507.github.io/CPNeRF/"
 ---

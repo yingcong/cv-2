@@ -13,5 +13,5 @@ publication_types:
 abstract: ''
 featured: false
 publication: '*Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)*'
-url_code: 'https://github.com/thua919/Sat2City-release'
+url_project: "https://ai4city-hkust.github.io/Sat2City/"
 ---

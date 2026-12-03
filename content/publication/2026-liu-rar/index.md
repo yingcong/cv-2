@@ -22,4 +22,5 @@ url_pdf: https://arxiv.org/pdf/2610.16302
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2610.16302
+url_project: "https://hkust-longgroup.github.io/RAR/"
 ---

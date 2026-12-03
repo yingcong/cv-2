@@ -21,4 +21,5 @@ url_pdf: https://arxiv.org/pdf/2609.34651
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2609.34651
+url_project: "https://ltt-o.github.io/DirectUV.github.io/"
 ---

@@ -22,7 +22,6 @@ abstract: ''
 featured: false
 publication: '*arXiv preprint arXiv:2604.15299*'
 url_pdf: https://arxiv.org/pdf/2604.15299
-url_code: https://github.com/VideoVerses/AnimationBench
 url_project: https://animationbench.github.io/
 links:
 - name: arXiv

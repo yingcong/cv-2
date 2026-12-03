@@ -47,4 +47,6 @@ url_pdf: https://arxiv.org/pdf/2608.04589
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2608.04589
+url_code: "https://github.com/EgoCross-Benchmark/EgoCrossCodes"
+url_dataset: "https://huggingface.co/datasets/myuniverse/EgoCross"
 ---

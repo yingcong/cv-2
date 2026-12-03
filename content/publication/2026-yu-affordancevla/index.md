@@ -29,4 +29,6 @@ url_pdf: https://arxiv.org/pdf/2606.06155
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2606.06155
+url_code: "https://github.com/Skywalker-yqz/AffordanceVLA"
+url_project: "https://skywalker-yqz.github.io/AffordanceVLA/"
 ---

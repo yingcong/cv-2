@@ -12,5 +12,6 @@ publication_types:
 abstract: ''
 featured: false
 publication: '*Proceedings of the European conference on computer vision (ECCV)*'
+url_project: "https://bi-tta.github.io/"
 ---
 

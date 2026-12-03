@@ -88,4 +88,7 @@ url_pdf: https://arxiv.org/pdf/2610.26825
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2610.26825
+- name: Model
+  url: "https://huggingface.co/MemTensor/MemT-1.0-Flash"
+url_code: "https://github.com/MemTensor/MemT-1.0"
 ---

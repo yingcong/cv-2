@@ -26,4 +26,7 @@ url_project: https://zhifeichen097.github.io/ReWorld/
 links:
 - name: arXiv
   url: https://arxiv.org/abs/2608.23565
+- name: Model
+  url: "https://huggingface.co/zhifeichen097/ReWorld-5B"
+url_code: "https://github.com/zhifeichen097/ReWorld"
 ---
