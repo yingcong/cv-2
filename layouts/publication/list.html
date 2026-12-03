@@ -41,7 +41,7 @@
             {{ $slug := lower (path.Base .File.Dir) }}
             {{ $topic := index $bySlug $slug | default "other" }}
             <li data-paper-topic="{{ $topic }}">
-              {{ partial "functions/render_view" (dict "page" $ "item" . "view" "citation" "index" 0) }}
+              {{ partial "publication/archive-citation.html" . }}
             </li>
           {{ end }}
         </ul>
