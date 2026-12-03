@@ -1,0 +1,59 @@
+{{ define "main" }}
+{{ $papers := .RegularPages.ByDate.Reverse }}
+{{ $years := $papers.GroupByDate "2006" "desc" }}
+{{ $topics := site.Data.publication_topics }}
+{{ $bySlug := dict }}
+{{ range $topics }}
+  {{ $topic := .id }}
+  {{ range .papers }}
+    {{ $bySlug = merge $bySlug (dict . $topic) }}
+  {{ end }}
+{{ end }}
+
+<link rel="stylesheet" href="{{ "css/publication-archive.css" | relURL }}">
+<div class="publication-archive" data-publication-archive>
+  <header class="publication-archive-header">
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+    <div class="publication-archive-modes" role="group" aria-label="Group publications" hidden data-archive-modes>
+      <button type="button" data-mode="year" aria-pressed="true" aria-controls="publication-groups">By year</button>
+      <button type="button" data-mode="topic" aria-pressed="false" aria-controls="publication-groups">By topic</button>
+    </div>
+  </header>
+
+  <nav class="publication-archive-jumps" aria-label="Jump to year" data-year-nav>
+    {{ range $years }}
+      <a href="#year-{{ .Key }}">{{ .Key }}</a>
+    {{ end }}
+  </nav>
+  <nav class="publication-archive-jumps" aria-label="Jump to topic" data-topic-nav hidden>
+    {{ range $topics }}
+      <a href="#topic-{{ .id }}">{{ .label }}</a>
+    {{ end }}
+  </nav>
+
+  <div id="publication-groups">
+    {{ range $years }}
+      <section class="publication-archive-group" id="year-{{ .Key }}" aria-labelledby="heading-year-{{ .Key }}" data-year-group>
+        <h2 id="heading-year-{{ .Key }}">{{ .Key }}</h2>
+        <ul class="publication-archive-list" role="list">
+          {{ range .Pages.ByDate.Reverse }}
+            {{ $slug := lower (path.Base .File.Dir) }}
+            {{ $topic := index $bySlug $slug | default "other" }}
+            <li data-paper-topic="{{ $topic }}">
+              {{ partial "functions/render_view" (dict "page" $ "item" . "view" "citation" "index" 0) }}
+            </li>
+          {{ end }}
+        </ul>
+      </section>
+    {{ end }}
+    {{ range $topics }}
+      <section class="publication-archive-group" id="topic-{{ .id }}" aria-labelledby="heading-topic-{{ .id }}" data-topic-group="{{ .id }}" hidden>
+        <h2 id="heading-topic-{{ .id }}">{{ .label }}</h2>
+        <ul class="publication-archive-list" role="list"></ul>
+      </section>
+    {{ end }}
+  </div>
+</div>
+<script src="{{ "js/publication-archive.js" | relURL }}" defer></script>
+{{ end }}

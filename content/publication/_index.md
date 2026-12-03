@@ -1,5 +1,5 @@
 ---
-title: Selected Publications
+title: All Publications
 cms_exclude: false
 count: 0
 # View.

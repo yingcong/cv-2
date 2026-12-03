@@ -1,5 +1,5 @@
 [build]
-  command = "hugo --gc --minify -b $URL && npx pagefind --source 'public'"
+  command = "hugo --gc --minify -b $URL && rm -rf public/publication/page && npx pagefind --source 'public'"
   publish = "public"
 
 [build.environment]
@@ -10,12 +10,19 @@
   HUGO_ENV = "production"
 
 [context.deploy-preview]
-  command = "hugo --gc --minify --buildFuture -b $DEPLOY_PRIME_URL && npx pagefind --source 'public'"
+  command = "hugo --gc --minify --buildFuture -b $DEPLOY_PRIME_URL && rm -rf public/publication/page && npx pagefind --source 'public'"
 
 [context.branch-deploy]
-  command = "hugo --gc --minify -b $DEPLOY_PRIME_URL && npx pagefind --source 'public'"
+  command = "hugo --gc --minify -b $DEPLOY_PRIME_URL && rm -rf public/publication/page && npx pagefind --source 'public'"
 
 [[plugins]]
   package = "netlify-plugin-hugo-cache-resources"
   [plugins.inputs]
     debug = true
+
+# The complete archive no longer divides papers into numbered pages.
+[[redirects]]
+  from = "/publication/page/*"
+  to = "/publication/"
+  status = 301
+  force = true
