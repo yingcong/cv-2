@@ -22,6 +22,10 @@ Key Innovations:
 
 TransPixeler effectively generates diverse and consistent RGBA videos, advancing the possibilities for VFX and interactive content creation. Our approach demonstrates that it's possible to extend existing video generation models to handle transparency without sacrificing their original capabilities.
 
+### Real-world use: Transparent video in Adobe Firefly
+
+The transparent-video technology developed in our HKUST(GZ)–Adobe Research collaboration on TransPixeler was incorporated into Adobe Firefly, as confirmed by [Adobe Research coauthor Yijun Li](https://yijunmaverick.github.io/publications/) and [first author Luozhou Wang](https://wileewang.github.io/). [Adobe’s product documentation](https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-video/generate-videos-with-transparent-backgrounds.html) explains how creators can generate videos with transparent backgrounds and download separate foreground and alpha videos for compositing.
+
 This work has been featured on social media and received significant attention from the research and VFX community:
 
 ![Social Media Impact](2.png)
