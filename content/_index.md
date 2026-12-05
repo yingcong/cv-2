@@ -111,7 +111,7 @@ sections:
         <li><a href="https://www.ccf.org.cn/YOCSEF/hdjh/lt/2024-11-22/834871.shtml">First Prize, CSIG Natural Science Award</a></li>
         <li><a href="https://cse.hkust.edu.hk/News/UbiComp_ISWC2025/">ACM IMWUT Distinguished Paper Award</a> (WaveBP)</li>
         <li><a href="https://www.yingcong.me/post/2023-ref-neus/">ICCV Best Paper Award Nominee</a> (Ref-NeuS)</li>
-        <li><a href="https://arxiv.org/html/2608.04589v1#S3">CVPR EgoCross Challenge</a>: First Place in both Source-Limited and Open-Source tracks (faculty mentor, DomainWiseInfer)</li>
+        <li><a href="https://arxiv.org/html/2608.04589v1#S3">CVPR EgoCross Challenge</a>: First Place in both Source-Limited and Open-Source tracks (DomainWiseInfer)</li>
         <li><a href="https://www.yingcong.me/post/2024-icra/">ICRA RoboDrive Challenge</a>: First Place, Track 1: Robust BEV Detection</li>
         <li><a href="https://infh.hkust-gz.edu.cn/blog/2026/07/20/信息枢纽科研卓越奖-教学卓越奖获奖名单/">HKUST(GZ) Information Hub Faculty Research Excellence Award</a></li>
         <li><a href="https://www.ccf.org.cn/Media_list/YEF/2026-05-19/896293.shtml">Guangdong Association of Artificial Intelligence Science Progress Award</a>（广东省人工智能学会科学进步奖）</li>
