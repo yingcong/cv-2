@@ -1,5 +1,5 @@
 ---
-title: "Our CVPR paper \"TransPixeler: Advancing Text-to-Video Generation with Transparency\" is getting noticed"
+title: "TransPixeler: From CVPR Research to Transparent Video in Adobe Firefly"
 summary: "Luozhou Wang, Yijun Li, Zhifei Chen, Jui-Hsien Wang, Zhifei Zhang, He Zhang, Zhe Lin, Ying-Cong Chen"
 date: 2025-01-09
 authors:
