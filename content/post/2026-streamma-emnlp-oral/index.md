@@ -6,7 +6,7 @@ authors:
   - admin
 ---
 
-Our paper [*Streaming Communication in Multi-Agent Reasoning*](https://aclanthology.org/2026.emnlp-main.244/), led by Zhen Yang, was selected for an oral presentation at the EMNLP 2026 main conference.
+Our paper [*Streaming Communication in Multi-Agent Reasoning*](https://aclanthology.org/2026.emnlp-main.244/) was selected for an oral presentation at the EMNLP 2026 main conference.
 
 StreamMA changes when agents share their work. Instead of waiting for one agent to finish its entire response, the next agent can start reasoning as soon as the first step arrives. In the paper's experiments, this reduced waiting time and improved accuracy over serial handoffs.
 
