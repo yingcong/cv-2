@@ -23,3 +23,7 @@ links:
 - name: arXiv
   url: https://arxiv.org/abs/2608.16721
 ---
+
+## External research use
+
+The authors of [GenDAG](https://arxiv.org/html/2611.36311) evaluated the released GenRouter as a baseline for agentic image generation. Their comparison used the same Qwen-Image-2.1 generator and MiMo-V2.6-Flash reasoning model across the compared agents.

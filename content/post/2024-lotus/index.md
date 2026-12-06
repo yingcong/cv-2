@@ -1,6 +1,6 @@
 ---
-title: "Our arxiv paper \"Lotus Diffusion-based Visual Foundation Model for High-quality Dense Prediction\" is getting noticed "
-summary: "Jing He, Haodong Li, Wei Yin, Yixun Liang, Leheng Li, Kaiqiang Zhou, Hongbo Zhang, Bingbing Liu, Ying-Cong Chen"
+title: "Lotus powers depth preprocessing in a ComfyUI workflow"
+summary: "Comfy’s SD3.5 Large Depth workflow uses our Lotus checkpoint to turn a reference image into a depth map for image generation."
 date: 2024-09-27
 authors:
   - admin
@@ -22,6 +22,10 @@ By addressing these key challenges and thoroughly validating our design choices,
 
 This work is selected as the daily paper on Hugging Face upon release.
 ![Alt text](dailypaper.jpg)
+
+### External use: Depth-guided image generation in ComfyUI
+
+[Comfy’s SD3.5 Large Depth workflow](https://comfy.org/hub/workflows/sd3-5-large-depth-45a8be9c1124/) uses our `lotus-depth-d-v1-1.safetensors` checkpoint to turn a reference image into a depth map. The workflow then uses that map to guide image generation, so the output can follow the reference image’s layout and perspective.
 
 For more information, please visit  [EnVision-Research GitHub repository](https://github.com/EnVision-Research/Lotus).
 

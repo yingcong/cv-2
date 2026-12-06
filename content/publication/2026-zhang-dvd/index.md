@@ -32,3 +32,7 @@ links:
 - name: arXiv
   url: https://arxiv.org/abs/2603.12250
 ---
+
+## External research use
+
+The authors of [VG3R](https://arxiv.org/abs/2611.28520), a feed-forward 3D reconstruction system, initialized part of their model with the DVD v1.1 weights and fine-tuned it for reconstruction. They also ran DVD as a video-depth baseline. The [VG3R code and model setup](https://github.com/KTH-RPL/VG3R) document which weights they used.
