@@ -1,0 +1,10 @@
+/* Use both biography columns when Interests is the only populated column. */
+.homepage-biography .grid-cols-2 > :only-child {
+  grid-column: 1 / -1;
+}
+
+/* Wrapped interest labels align with their first line, not the bullet. */
+.homepage-biography .list-disc.list-inside {
+  list-style-position: outside;
+  padding-inline-start: 1.25em;
+}
