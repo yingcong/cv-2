@@ -31,20 +31,49 @@ sections:
           size: cover
           position: center
           parallax: false
-  - block: markdown
+  - block: research-impact
     id: real-world-impact
     content:
-      title: 'Selected Real-World Impact'
-      subtitle: ''
-      text: |-
-        Beyond academic publications, we actively translate our research into open-source infrastructure, real-world workflows, educational systems, and healthcare applications:
-
-        - **Open-Source Infrastructure & Ecosystem Adoption:** Our ecosystem spans [67+ public repositories with 10K+ GitHub stars](/post/2026-open-source-milestone/). [Lotus](/publication/2025-he-lotus/) (ICLR 2025) has [native support in ComfyUI](https://github.com/Comfy-Org/ComfyUI/blob/master/comfy/model_base.py) and is used in [NVIDIA GenAI Creator Toolkit workflows](https://github.com/NVIDIA/NVIDIA-GenAI-Creator-Toolkit/blob/main/workflows/07-video-to-video/README.md). [LongLive 2.0](/post/2026-longlive-2-sglang/) is supported in SGLang. [SketchDream](https://hongbofu.people.ust.hk/doc/SketchDream_SIGGRAPH2024.pdf#page=6) uses [LucidDreamer](/publication/2024-liang-luciddreamer/)'s Interval Score Matching, and [REFRAME](https://github.com/MARVELOUSJI/REFRAME) uses [Ref-NeuS](/publication/2023-ge-refneus/) to initialize meshes. [PhysDrive](/publication/2025-wang-physdrive/) (NeurIPS 2025) is supported by [rPPG-Toolbox](https://github.com/ubicomplab/rPPG-Toolbox/blob/main/main.py) and was used for unseen-domain evaluation in the [CVPR 2026 SVC Challenge](https://openaccess.thecvf.com/content/CVPR2026W/SVC/papers/Zhu_SVC_2026_the_Second_Multimodal_Deception_Detection_Challenge_and_the_CVPRW_2026_paper.pdf#page=7).
-        - **Creative Generation & Industrial Vision in Practice:** [TransPixeler](/post/2024-transpixeler/), developed with Adobe Research, contributed to transparent video generation in Adobe Firefly. [Kiss3DGen](/post/2025-kiss3dgen/) was one of the technologies behind Quwan's digital volunteer Xiaole for China's 15th National Games. In collaboration with SmartMore, we developed [Defect Spectrum](/publication/2024-yang-defect/) for industrial defect synthesis and [Ref-NeuS](/publication/2023-ge-refneus/) and [GNeRP](/publication/2024-li-gnerp/) for reflective 3D reconstruction.
-        - **AI-Native Educational Systems (Bloom & FractFlow):** To extend structured expert guidance beyond scheduled lectures, we developed [Bloom](https://bloombook.cn/), an instructor-aligned interactive AI tutorial and diagnostic learning environment used in undergraduate Computer Vision teaching, alongside the [FractFlow](https://github.com/EnVision-Research/FractFlow) framework for hands-on system building.
-        - **Non-Contact Physiological Sensing & Clinical AI:** Our healthcare AI research spans nocturnal breathing-based Parkinson's disease assessment ([Nature Medicine, 2022](/publication/2022-yang-parkinson/), featured in [*Nature Medicine*'s 2022 Year in Review](https://www.nature.com/articles/s41591-022-02146-x)), non-contact physiological and millimeter-wave sensing ([RhythmGaussian](/publication/2025-lu-rhythmguassian/), ICCV 2025 Highlight; [WaveBP](/post/2025-wavebp-distinguished-paper/), ACM IMWUT Distinguished Paper Award), and collaborative clinical foundation models for CT interpretation ([CARE](/publication/2026-zhuang-ct-foundation/)) and breast pathology ([BRAVE](/publication/2026-xu-breast-vision-pathology/)).
-    design:
-      columns: '1'
+      title: 'Research in Practice'
+      intro: 'Where our research is used, from production tools and open-source software to teaching and health research.'
+      links:
+        - label: EnVision on GitHub
+          url: https://github.com/EnVision-Research
+        - label: 67+ repositories · 10K+ GitHub stars
+          url: /post/2026-open-source-milestone/
+      cases:
+        - label: Creative tools
+          title: Transparent video in Adobe Firefly
+          text: 'TransPixeler, developed with Adobe Research, contributed to generating transparent video for compositing in Firefly.'
+          links:
+            - label: How TransPixeler reached Firefly
+              url: /post/2024-transpixeler/
+            - label: Adobe’s transparency guide
+              url: https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-video/generate-videos-with-transparent-backgrounds.html
+        - label: Open-source workflows
+          title: Lotus in ComfyUI and NVIDIA workflows
+          text: 'ComfyUI supports Lotus natively, and NVIDIA’s GenAI Creator Toolkit uses it to estimate depth in its video-to-video workflow.'
+          links:
+            - label: ComfyUI workflow
+              url: https://comfy.org/hub/workflows/lotus-depth-439a815b15a0/
+            - label: NVIDIA toolkit
+              url: https://github.com/NVIDIA/NVIDIA-GenAI-Creator-Toolkit/blob/main/workflows/07-video-to-video/README.md
+        - label: Teaching
+          title: Bloom in the computer vision classroom
+          text: 'Students use interactive tutorials aligned with the course and get feedback as they work through computer vision concepts.'
+          links:
+            - label: Explore Bloom
+              url: https://bloombook.cn/
+            - label: Course syllabus
+              url: https://infh.hkust-gz.edu.cn/wp-content/uploads/2026/02/Syllabus-AIAA3201-L01_25-26-Spring.pdf
+        - label: Health research
+          title: Benchmarking contactless sensing
+          text: 'PhysDrive is supported by rPPG-Toolbox and was used to test generalization to an unseen setting in the CVPR 2026 SVC Challenge.'
+          links:
+            - label: rPPG-Toolbox
+              url: https://github.com/ubicomplab/rPPG-Toolbox/blob/main/main.py
+            - label: CVPR challenge report
+              url: https://openaccess.thecvf.com/content/CVPR2026W/SVC/papers/Zhu_SVC_2026_the_Second_Multimodal_Deception_Detection_Challenge_and_the_CVPRW_2026_paper.pdf#page=7
   - block: markdown
     id: prospective-students
     content:

@@ -1,0 +1,26 @@
+{{- $content := .wcBlock.content -}}
+<div class="impact-examples" aria-labelledby="impact-heading">
+  <div class="impact-intro">
+    <h2 id="impact-heading">{{ $content.title }}</h2>
+    <p>{{ $content.intro }}</p>
+    <ul class="impact-links impact-top-links" aria-label="EnVision research links">
+      {{ range $content.links }}
+        <li><a href="{{ .url }}">{{ .label }}</a></li>
+      {{ end }}
+    </ul>
+  </div>
+  <ul class="impact-grid" aria-label="Research impact examples">
+    {{ range $content.cases }}
+      <li class="impact-card">
+        <p class="impact-label">{{ .label }}</p>
+        <h3>{{ .title }}</h3>
+        <p class="impact-description">{{ .text }}</p>
+        <ul class="impact-links" aria-label="Supporting links">
+          {{ range .links }}
+            <li><a href="{{ .url }}">{{ .label }}</a></li>
+          {{ end }}
+        </ul>
+      </li>
+    {{ end }}
+  </ul>
+</div>

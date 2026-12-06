@@ -13,3 +13,66 @@
 .standalone-article > main {
   max-width: 54rem;
 }
+
+/* A short set of paired claims and evidence, instead of a long link list. */
+.impact-examples {
+  width: min(100%, 64rem);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+  color: #162622;
+}
+.impact-intro { margin-bottom: 1.5rem; }
+.impact-intro h2 {
+  margin: 0 0 .55rem;
+  font-size: clamp(1.7rem, 3vw, 2.15rem);
+  font-weight: 750;
+  letter-spacing: -.025em;
+  line-height: 1.2;
+}
+.impact-intro > p { margin: 0; color: #43564f; max-width: 59ch; }
+.impact-grid, .impact-links { list-style: none; margin: 0; padding: 0; }
+.impact-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .9rem; }
+.impact-card {
+  display: flex;
+  flex-direction: column;
+  gap: .6rem;
+  min-width: 0;
+  border: 1px solid #d9e6df;
+  border-radius: .85rem;
+  padding: 1.15rem 1.25rem;
+  background-color: #f7faf8;
+}
+.impact-label {
+  font-size: .72rem;
+  color: #28634f;
+  letter-spacing: .075em;
+  text-transform: uppercase;
+  font-weight: 750;
+}
+.impact-card h3 {
+  font-size: 1.19rem;
+  font-weight: 700;
+  line-height: 1.26;
+  letter-spacing: -.01em;
+}
+.impact-description { margin-bottom: .25rem; color: #43564f; font-size: .95rem; }
+.impact-links { display: flex; flex-wrap: wrap; gap: .25rem 1.05rem; align-items: baseline; font-size: .86rem; }
+.impact-card .impact-links { margin-top: auto; }
+.impact-top-links { margin-top: .85rem; }
+.impact-links a {
+  color: #09634a;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: .21em;
+}
+.impact-links a:hover { text-decoration-thickness: 2px; }
+.impact-links a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.dark .impact-examples { color: #edf7f1; }
+.dark .impact-card { border-color: #344b42; background-color: #192821; }
+.dark :is(.impact-intro > p, .impact-description) { color: #c2d1c9; }
+.dark :is(.impact-links a, .impact-label) { color: #a5e3c6; }
+@media (max-width: 700px) {
+  .impact-examples { padding: 0 1rem; }
+  .impact-grid { grid-template-columns: minmax(0,1fr); }
+  .impact-card { padding: 1rem; }
+}
