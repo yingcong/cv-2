@@ -36,7 +36,7 @@ sections:
       title: 'Prospective Students'
       subtitle: ''
       text: |-
-        My current research is increasingly focused on AI systems grounded in real-world deployment, real data, and long-term data flywheels. I am especially interested in problems that cannot be solved by simply following existing papers, benchmarks, or publication-driven templates.
+        My current research is increasingly focused on self-evolving agents, expert-in-the-loop workflows, and AI systems grounded in real-world deployment and long-term data flywheels. I am especially interested in problems that cannot be solved by simply following existing papers, benchmarks, or publication-driven templates.
 
         I am looking for students who are willing to work on uncertain, long-horizon problems, care about real-world impact and durable technical value, and can stay focused without being driven solely by short-term metrics such as paper counts, internships, or resume building.
 
@@ -117,7 +117,7 @@ sections:
         <li><a href="https://www.ccf.org.cn/Media_list/YEF/2026-05-19/896293.shtml">Guangdong Association of Artificial Intelligence Science Progress Award</a>（广东省人工智能学会科学进步奖）</li>
         <li><a href="https://www.ccf.org.cn/Media_list/YEF/2026-05-19/896293.shtml">Guangdong Industrial Software Science and Technology Award</a>（广东省工业软件科学技术奖）</li>
         <li><a href="https://www.ccf.org.cn/Chapters/Local_Activities/Chapter_News/2021-10-12/745143.shtml">First Prize, Second Guangdong Computer Science Young Scholars Academic Showcase</a> (CCF; 广东省第二届计算机青年学者学术秀)</li>
-        <li><a href="https://personal.hkust-gz.edu.cn/hedengbo/assets/publicationPDFs/Wang_IEEE_JBHI_2024a.pdf">Hong Kong PhD Fellowship</a></li>
+        <li><a href="https://cerg1.ugc.edu.hk/hkpfs/index.html">Hong Kong PhD Fellowship</a></li>
         </ul>
     design:
       columns: '1'

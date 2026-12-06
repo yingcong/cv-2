@@ -1,5 +1,5 @@
 ---
-title: 'RhythmGuassian: Repurposing Generalizable Gaussian Model For Remote Physiological Measurement'
+title: 'RhythmGaussian: Repurposing Generalizable Gaussian Model For Remote Physiological Measurement'
 date: '2025-01-01'
 draft: false
 publishDate: '2025-01-01T00:00:00Z'
