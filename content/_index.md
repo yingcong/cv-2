@@ -32,6 +32,20 @@ sections:
           position: center
           parallax: false
   - block: markdown
+    id: real-world-impact
+    content:
+      title: 'Selected Real-World Impact'
+      subtitle: ''
+      text: |-
+        Beyond academic publications, we actively translate our research into open-source infrastructure, real-world workflows, educational systems, and healthcare applications:
+
+        - **Open-Source Infrastructure & Ecosystem Adoption:** Our ecosystem spans [67+ public repositories with 10K+ GitHub stars](/post/2026-open-source-milestone/). [Lotus](/publication/2025-he-lotus/) (ICLR 2025) has [native support in ComfyUI](https://github.com/Comfy-Org/ComfyUI/blob/master/comfy/model_base.py) and is used in [NVIDIA GenAI Creator Toolkit workflows](https://github.com/NVIDIA/NVIDIA-GenAI-Creator-Toolkit/blob/main/workflows/07-video-to-video/README.md). [LongLive 2.0](/post/2026-longlive-2-sglang/) is supported in SGLang. [SketchDream](https://hongbofu.people.ust.hk/doc/SketchDream_SIGGRAPH2024.pdf#page=6) uses [LucidDreamer](/publication/2024-liang-luciddreamer/)'s Interval Score Matching, and [REFRAME](https://github.com/MARVELOUSJI/REFRAME) uses [Ref-NeuS](/publication/2023-ge-refneus/) to initialize meshes. [PhysDrive](/publication/2025-wang-physdrive/) (NeurIPS 2025) is supported by [rPPG-Toolbox](https://github.com/ubicomplab/rPPG-Toolbox/blob/main/main.py) and was used for unseen-domain evaluation in the [CVPR 2026 SVC Challenge](https://openaccess.thecvf.com/content/CVPR2026W/SVC/papers/Zhu_SVC_2026_the_Second_Multimodal_Deception_Detection_Challenge_and_the_CVPRW_2026_paper.pdf#page=7).
+        - **Creative Generation & Industrial Vision in Practice:** [TransPixeler](/post/2024-transpixeler/), developed with Adobe Research, contributed to transparent video generation in Adobe Firefly. [Kiss3DGen](/post/2025-kiss3dgen/) was one of the technologies behind Quwan's digital volunteer Xiaole for China's 15th National Games. In collaboration with SmartMore, we developed [Defect Spectrum](/publication/2024-yang-defect/) for industrial defect synthesis and [Ref-NeuS](/publication/2023-ge-refneus/) and [GNeRP](/publication/2024-li-gnerp/) for reflective 3D reconstruction.
+        - **AI-Native Educational Systems (Bloom & FractFlow):** To extend structured expert guidance beyond scheduled lectures, we developed [Bloom](https://bloombook.cn/), an instructor-aligned interactive AI tutorial and diagnostic learning environment used in undergraduate Computer Vision teaching, alongside the [FractFlow](https://github.com/EnVision-Research/FractFlow) framework for hands-on system building.
+        - **Non-Contact Physiological Sensing & Clinical AI:** Our healthcare AI research spans nocturnal breathing-based Parkinson's disease assessment ([Nature Medicine, 2022](/publication/2022-yang-parkinson/), featured in [*Nature Medicine*'s 2022 Year in Review](https://www.nature.com/articles/s41591-022-02146-x)), non-contact physiological and millimeter-wave sensing ([RhythmGaussian](/publication/2025-lu-rhythmguassian/), ICCV 2025 Highlight; [WaveBP](/post/2025-wavebp-distinguished-paper/), ACM IMWUT Distinguished Paper Award), and collaborative clinical foundation models for CT interpretation ([CARE](/publication/2026-zhuang-ct-foundation/)) and breast pathology ([BRAVE](/publication/2026-xu-breast-vision-pathology/)).
+    design:
+      columns: '1'
+  - block: markdown
     id: prospective-students
     content:
       title: 'Prospective Students'
@@ -42,6 +56,8 @@ sections:
         I am looking for students who are willing to work on uncertain, long-horizon problems, care about real-world impact and durable technical value, and can stay focused without being driven solely by short-term metrics such as paper counts, internships, or resume building.
 
         We value long-term technical moats, strong system execution, and closed-loop validation in real scenarios over short-term metric optimization. If you resonate with this vision and want to build AI systems that truly matter, please read my full advising statement before reaching out.
+
+        **Alumni:** Graduates and mentees from our group have gone on to research scientist roles at leading industry labs (including NVIDIA Research, Tencent, and Huawei), tech entrepreneurship, and doctoral programs at world-class universities (such as UC San Diego, UCL, Brown, Dartmouth, and HKUST).
 
         <a href="/prospective-students/">Read the full advising statement</a>
     design:
@@ -112,7 +128,9 @@ sections:
         <li><a href="https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/9">Stanford/Elsevier World’s Top 2% Scientists</a></li>
         <li>First Prize, CSIG Natural Science Award</li>
         <li><a href="https://dl.acm.org/doi/10.1145/3699781">ACM IMWUT Distinguished Paper Award</a> (WaveBP)</li>
-        <li><a href="https://www.yingcong.me/post/2023-ref-neus/">ICCV Best Paper Award Nominee</a> (Ref-NeuS)</li>
+        <li><a href="/post/2023-ref-neus/">ICCV Best Paper Award Nominee</a> (Ref-NeuS, Oral)</li>
+        <li>First Prize, HKUST(GZ) Teaching Achievement Award (Undergraduate Education)</li>
+        <li><a href="/post/2026-iccv-highlights/">ICCV 2025 Highlight Papers</a> (PRM, RhythmGaussian) &amp; <a href="/post/2025-luciddreamer/">CVPR 2024 Highlight Paper</a> (LucidDreamer)</li>
         <li><a href="https://arxiv.org/html/2608.04589v1#S3">CVPR EgoCross Challenge</a>: First Place in both Source-Limited and Open-Source tracks (DomainWiseInfer)</li>
         <li><a href="https://www.yingcong.me/post/2024-icra/">ICRA RoboDrive Challenge</a>: First Place, Track 1: Robust BEV Detection</li>
         <li><a href="https://infh.hkust-gz.edu.cn/blog/2026/07/20/信息枢纽科研卓越奖-教学卓越奖获奖名单/">HKUST(GZ) Information Hub Faculty Research Excellence Award</a></li>

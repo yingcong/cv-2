@@ -1,6 +1,7 @@
 ---
 # Display name
 title: Ying-Cong Chen
+name_pronunciation: 陈颖聪
 
 # Full name (for SEO)
 first_name: Ying-Cong
@@ -128,6 +129,6 @@ interests:
 
 ## About Me
 
-I am an Assistant Professor at [AI Thrust, Information Hub](https://www.hkust-gz.edu.cn/academics/hubs-and-thrust-areas/information-hub/artificial-intelligence/) of [Hong Kong University of Science and Technology (Guangzhou)](https://hkust-gz.edu.cn). I am also an Affiliated Assistant Professor of the [department of Computer Science & Engineering](https://www.cse.ust.hk) (Clear Water Bay Campus). I am a faculty member of the [Deep Vision Lab](https://www.dvlab.ai). Previously, I was a Postdoctoral Associate at [Computer Science & Artificial Intelligence Lab](https://www.csail.mit.edu) of [Massachusetts Institute of Technology](https://www.mit.edu), where I had the privilege of working with Prof. [Dina Katabi](https://people.csail.mit.edu/dina). I earned my Ph.D. degree from the [Chinese University of Hong Kong](https://www.cuhk.edu.hk/english/index.html), under the mentorship of Prof. [Jiaya Jia](https://jiaya.me). I was selected for the National Youth Talent Program (Overseas). For more information about my research group, please visit [EnVision-Research](https://envision-research.hkust-gz.edu.cn).
+I am an Assistant Professor at [AI Thrust, Information Hub](https://www.hkust-gz.edu.cn/academics/hubs-and-thrust-areas/information-hub/artificial-intelligence/) of [Hong Kong University of Science and Technology (Guangzhou)](https://hkust-gz.edu.cn). I am also an Affiliated Assistant Professor of the [department of Computer Science & Engineering](https://www.cse.ust.hk) (Clear Water Bay Campus). I am a faculty member of the [Deep Vision Lab](https://www.dvlab.ai). Previously, I was a Postdoctoral Associate at [Computer Science & Artificial Intelligence Lab](https://www.csail.mit.edu) of [Massachusetts Institute of Technology](https://www.mit.edu), where I had the privilege of working with Prof. [Dina Katabi](https://people.csail.mit.edu/dina). I earned my Ph.D. degree from the [Chinese University of Hong Kong](https://www.cuhk.edu.hk/english/index.html), under the mentorship of Prof. [Jiaya Jia](https://jiaya.me). I was selected for the National Youth Talent Program (Overseas). For more information about my research group, please visit [EnVision-Research](https://envision-research.hkust-gz.edu.cn) ([GitHub](https://github.com/EnVision-Research)).
 
 I maintain a long-term research collaboration with [Knowin AI](https://knowinai.com/) on real-world AI systems, long-horizon agents, and embodied intelligence. Beyond joint research projects, this collaboration plays an important role in student training, including co-mentoring PhD students, supporting research internships, and building bridges between academic research and real-world deployment.

@@ -44,3 +44,5 @@ I value students who can turn ideas into working systems, datasets, experiments,
 This is not the easiest path, nor is it necessarily the most efficient path by short-term academic metrics. But I believe it is closer to where the most important AI research is going.
 
 If this direction resonates with you, and if you are willing to commit to real-world AI problems over a long horizon, you are welcome to reach out.
+
+**Alumni:** Graduates and mentees from our group have gone on to research scientist roles at leading industry labs (including NVIDIA Research, Tencent, and Huawei), tech entrepreneurship, and doctoral programs at world-class universities (such as UC San Diego, UCL, Brown, Dartmouth, and HKUST).

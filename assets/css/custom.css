@@ -8,3 +8,8 @@
   list-style-position: outside;
   padding-inline-start: 1.25em;
 }
+
+/* Limit the line length and center standalone News and advising articles. */
+.standalone-article > main {
+  max-width: 54rem;
+}
