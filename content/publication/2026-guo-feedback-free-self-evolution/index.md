@@ -22,3 +22,7 @@ links:
 - name: arXiv
   url: https://arxiv.org/abs/2611.25534
 ---
+
+## SkillDiff
+
+SkillDiff identifies procedural knowledge in expert-written agent skills that models do not tend to generate on their own. It highlights that knowledge in the original skill without rewriting the instructions or requiring task feedback.

@@ -1,6 +1,7 @@
 ---
 # Leave the homepage title empty to use the site title
 title: ""
+summary: 'Ying-Cong Chen | Assistant Professor at HKUST(GZ). Researching Self-Evolving & Long-Horizon Agents, Expert-in-the-Loop Workflows, and Multimodal Generative Models.'
 date: 2022-10-24
 type: landing
 

@@ -20,7 +20,7 @@ Key Findings:
 
 By addressing these key challenges and thoroughly validating our design choices, Lotus achieves state-of-the-art (SoTA) performance in zero-shot depth and surface normal estimation across a variety of datasets, with minimal training data. This systematic analysis has allowed us to develop a powerful and efficient model that not only excels in dense prediction tasks but also enables a wide range of applications, including joint estimation and 3D reconstruction from single or multiple views.
 
-This work is selected as the daily paper on Huggng faces upon released. 
+This work is selected as the daily paper on Hugging Face upon release.
 ![Alt text](dailypaper.jpg)
 
 For more information, please visit  [EnVision-Research GitHub repository](https://github.com/EnVision-Research/Lotus).
