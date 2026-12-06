@@ -105,26 +105,6 @@
   status = 301
 
 [[redirects]]
-  from = "/publication/2016-he-cross/"
-  to = "https://ieeexplore.ieee.org/document/7900161"
-  status = 301
-
-[[redirects]]
-  from = "/publication/2017-shen-convolutional/"
-  to = "https://arxiv.org/abs/1704.02071"
-  status = 301
-
-[[redirects]]
-  from = "/publication/2020-wu-particularity/"
-  to = "https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123490443.pdf"
-  status = 301
-
-[[redirects]]
-  from = "/publication/2020-yang-spatial/"
-  to = "https://openaccess.thecvf.com/content_CVPR_2020/html/Yang_Spatial-Temporal_Graph_Convolutional_Network_for_Video-Based_Person_Re-Identification_CVPR_2020_paper.html"
-  status = 301
-
-[[redirects]]
   from = "/publication_types/1/page/*"
   to = "/publication_types/1/"
   status = 301

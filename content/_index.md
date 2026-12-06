@@ -97,6 +97,7 @@ sections:
         folders:
           - publication
         exclude_featured: false
+        exclude_archive_only: true
     design:
       view: citation
 
