@@ -1,6 +1,7 @@
 [build]
-  command = "hugo --gc --minify -b $URL && rm -rf public/publication/page && npx pagefind --source 'public'"
-  publish = "public"
+  command = "rm -rf site-build && hugo --gc --minify -b $URL -d site-build && npx pagefind --site site-build"
+  # Do not deploy the historical generated files tracked in public/.
+  publish = "site-build"
 
 [build.environment]
   HUGO_VERSION = "0.126.3"
@@ -10,10 +11,10 @@
   HUGO_ENV = "production"
 
 [context.deploy-preview]
-  command = "hugo --gc --minify --buildFuture -b $DEPLOY_PRIME_URL && rm -rf public/publication/page && npx pagefind --source 'public'"
+  command = "rm -rf site-build && hugo --gc --minify --buildFuture -b $DEPLOY_PRIME_URL -d site-build && npx pagefind --site site-build"
 
 [context.branch-deploy]
-  command = "hugo --gc --minify -b $DEPLOY_PRIME_URL && rm -rf public/publication/page && npx pagefind --source 'public'"
+  command = "rm -rf site-build && hugo --gc --minify -b $DEPLOY_PRIME_URL -d site-build && npx pagefind --site site-build"
 
 [[plugins]]
   package = "netlify-plugin-hugo-cache-resources"
@@ -26,3 +27,144 @@
   to = "/publication/"
   status = 301
   force = true
+
+# Preserve bookmarks to genuine content without indexing duplicate pages.
+[[redirects]]
+  from = "/demos/lotus-depth-copy/"
+  to = "/demos/lotus-depth/"
+  status = 301
+
+[[redirects]]
+  from = "/demos/lotus/"
+  to = "/demos/lotus-depth/"
+  status = 301
+
+[[redirects]]
+  from = "/post/2024-kiss3dgen/"
+  to = "/post/2025-kiss3dgen/"
+  status = 301
+
+[[redirects]]
+  from = "/post/2024-luciddreamer/"
+  to = "/post/2025-luciddreamer/"
+  status = 301
+
+[[redirects]]
+  from = "/post/ref-neus/"
+  to = "/post/2023-ref-neus/"
+  status = 301
+
+[[redirects]]
+  from = "/post/page/2/"
+  to = "/post/"
+  status = 301
+
+[[redirects]]
+  from = "/publication/2023-liang-label/"
+  to = "/publication/2024-liang-mantranet/"
+  status = 301
+
+[[redirects]]
+  from = "/publication/2023-liang-label/2023-liang-label.pdf"
+  to = "/publication/2024-liang-mantranet/2024-liang-mantranet.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/publication/2023-liang-luciddreamer/"
+  to = "/publication/2024-liang-luciddreamer/"
+  status = 301
+
+[[redirects]]
+  from = "/publication/liang-2024-luciddreamer/"
+  to = "/publication/2024-liang-luciddreamer/"
+  status = 301
+
+[[redirects]]
+  from = "/publication/2024-li/"
+  to = "/publication/2024-li-gnerp/"
+  status = 301
+
+[[redirects]]
+  from = "/publication/lin-2024-mtmamba/"
+  to = "/publication/2024-lin-mtmamba/"
+  status = 301
+
+[[redirects]]
+  from = "/publication/tang-2024-incremental/"
+  to = "/publication/2024-tang-incremental/"
+  status = 301
+
+[[redirects]]
+  from = "/publication/tang-2024-learning/"
+  to = "/publication/2024-tang-learning/"
+  status = 301
+
+[[redirects]]
+  from = "/publication/wang-2024-text/"
+  to = "/publication/2024-wang-text/"
+  status = 301
+
+[[redirects]]
+  from = "/publication/2016-he-cross/"
+  to = "https://ieeexplore.ieee.org/document/7900161"
+  status = 301
+
+[[redirects]]
+  from = "/publication/2017-shen-convolutional/"
+  to = "https://arxiv.org/abs/1704.02071"
+  status = 301
+
+[[redirects]]
+  from = "/publication/2020-wu-particularity/"
+  to = "https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123490443.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/publication/2020-yang-spatial/"
+  to = "https://openaccess.thecvf.com/content_CVPR_2020/html/Yang_Spatial-Temporal_Graph_Convolutional_Network_for_Video-Based_Person_Re-Identification_CVPR_2020_paper.html"
+  status = 301
+
+[[redirects]]
+  from = "/publication_types/1/page/*"
+  to = "/publication_types/1/"
+  status = 301
+
+[[redirects]]
+  from = "/publication_types/2/page/*"
+  to = "/publication_types/2/"
+  status = 301
+
+[[redirects]]
+  from = "/tags/3d-vision/page/2/"
+  to = "/tags/3d-vision/"
+  status = 301
+
+[[redirects]]
+  from = "/tags/diffusion-model/"
+  to = "/tags/diffusion/"
+  status = 301
+
+[[redirects]]
+  from = "/tags/diffusion-model/page/*"
+  to = "/tags/diffusion/"
+  status = 301
+
+[[redirects]]
+  from = "/tags/face-manipulation/page/2/"
+  to = "/tags/face-manipulation/"
+  status = 301
+
+[[redirects]]
+  from = "/tags/generative-adversarial-networks/page/2/"
+  to = "/tags/generative-adversarial-networks/"
+  status = 301
+
+[[redirects]]
+  from = "/demos/transpixar/004.mp4"
+  to = "/demos/transpixar/featured.mp4"
+  status = 301
+
+[[redirects]]
+  from = "/post/2024-china3dv/%E4%B8%89%E7%BB%B4%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%B9%B4%E5%BA%A6%E8%BF%9B%E5%B1%95%E6%8A%A5%E5%91%8A%20-%200410%E7%BB%88%E7%A8%BF-v2.pdf"
+  to = "/post/2024-china3dv/3DGenAnnualReportChina3DV.pdf"
+  status = 301

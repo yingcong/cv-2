@@ -1,6 +1,6 @@
 ---
-title: "Our CVPR paper \"Kiss3DGen: Repurposing Image Diffusion Models for 3D Asset Generation\" is getting noticed"
-summary: "Jiantao Lin, Xin Yang, Meixi Chen, Yingjie Xu, Dongyu Yan, Leyi Wu, Xinli Xu, Lie Xu, Shunsi Zhang, Ying-Cong Chen"
+title: "Kiss3DGen used in a digital volunteer at China’s National Games"
+summary: "Kiss3DGen was one of the technologies behind Xiaole (小乐), Quwan’s digital volunteer in the “全运广州” mini-program for the 15th National Games."
 date: 2025-03-13
 authors:
   - admin
