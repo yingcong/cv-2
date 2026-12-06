@@ -27,7 +27,7 @@ Our extensive experiments demonstrate that Ref-NeuS achieves high-quality surfac
 ## Conclusion
 Being nominated for the Best Paper Award at ICCV 2023 is a great honor for our team. It acknowledges our efforts to advance the field of 3D reconstruction with innovative solutions that address long-standing challenges. We look forward to presenting our work at the conference and engaging with the community to further this exciting research.
 
-For more details, you can access the full paper [here](lhttps://g3956.github.io/).
+For more details, see the [project page](https://g3956.github.io/).
 
 ---
 

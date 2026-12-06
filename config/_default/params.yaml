@@ -40,7 +40,7 @@ header:
 # Site footer
 footer:
   copyright:
-    notice: '© {year} Ying-Cong Chen. This work is licensed under {license}'
+    notice: '© {year} Ying-Cong Chen.'
     license:
       enable: true
       allow_derivatives: false

@@ -40,7 +40,7 @@ sections:
 
         I am looking for students who are willing to work on uncertain, long-horizon problems, care about real-world impact and durable technical value, and can stay focused without being driven solely by short-term metrics such as paper counts, internships, or resume building.
 
-        If you are primarily looking for a conventional publication-driven PhD path, frequent industry internships, or short-term career optimization, my group may not be the best fit. If you resonate with this direction, please read my full advising statement before reaching out.
+        We value long-term technical moats, strong system execution, and closed-loop validation in real scenarios over short-term metric optimization. If you resonate with this vision and want to build AI systems that truly matter, please read my full advising statement before reaching out.
 
         <a href="/prospective-students/">Read the full advising statement</a>
     design:
@@ -106,16 +106,16 @@ sections:
       subtitle: ''
       text: |-
         <ul>
-        <li><a href="https://www.ccf.org.cn/YOCSEF/hdjh/lt/2024-11-22/834871.shtml">National Youth Talent Program (Overseas)</a></li>
+        <li>National Youth Talent Program (Overseas)</li>
         <li><a href="https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/9">Stanford/Elsevier World’s Top 2% Scientists</a></li>
-        <li><a href="https://www.ccf.org.cn/YOCSEF/hdjh/lt/2024-11-22/834871.shtml">First Prize, CSIG Natural Science Award</a></li>
-        <li><a href="https://cse.hkust.edu.hk/News/UbiComp_ISWC2025/">ACM IMWUT Distinguished Paper Award</a> (WaveBP)</li>
+        <li>First Prize, CSIG Natural Science Award</li>
+        <li><a href="https://dl.acm.org/doi/10.1145/3699781">ACM IMWUT Distinguished Paper Award</a> (WaveBP)</li>
         <li><a href="https://www.yingcong.me/post/2023-ref-neus/">ICCV Best Paper Award Nominee</a> (Ref-NeuS)</li>
         <li><a href="https://arxiv.org/html/2608.04589v1#S3">CVPR EgoCross Challenge</a>: First Place in both Source-Limited and Open-Source tracks (DomainWiseInfer)</li>
         <li><a href="https://www.yingcong.me/post/2024-icra/">ICRA RoboDrive Challenge</a>: First Place, Track 1: Robust BEV Detection</li>
         <li><a href="https://infh.hkust-gz.edu.cn/blog/2026/07/20/信息枢纽科研卓越奖-教学卓越奖获奖名单/">HKUST(GZ) Information Hub Faculty Research Excellence Award</a></li>
-        <li><a href="https://www.ccf.org.cn/Media_list/YEF/2026-05-19/896293.shtml">Guangdong Association of Artificial Intelligence Science Progress Award</a>（广东省人工智能学会科学进步奖）</li>
-        <li><a href="https://www.ccf.org.cn/Media_list/YEF/2026-05-19/896293.shtml">Guangdong Industrial Software Science and Technology Award</a>（广东省工业软件科学技术奖）</li>
+        <li>Guangdong Association of Artificial Intelligence Science Progress Award（广东省人工智能学会科学进步奖）</li>
+        <li>Guangdong Industrial Software Science and Technology Award（广东省工业软件科学技术奖）</li>
         <li><a href="https://www.ccf.org.cn/Chapters/Local_Activities/Chapter_News/2021-10-12/745143.shtml">First Prize, Second Guangdong Computer Science Young Scholars Academic Showcase</a> (CCF; 广东省第二届计算机青年学者学术秀)</li>
         <li><a href="https://cerg1.ugc.edu.hk/hkpfs/index.html">Hong Kong PhD Fellowship</a></li>
         </ul>
