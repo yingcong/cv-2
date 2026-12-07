@@ -45,13 +45,6 @@ cases:
         url: https://comfy.org/hub/workflows/lotus-depth-439a815b15a0/
       - label: NVIDIA toolkit
         url: https://github.com/NVIDIA/NVIDIA-GenAI-Creator-Toolkit/blob/main/workflows/07-video-to-video/README.md
-  - title: DVD weights in VG3R’s video-to-3D reconstruction
-    text: 'The VG3R team used the released DVD v1.1 LoRA weights to initialize reconstruction experiments and ran DVD separately as a video-depth baseline.'
-    links:
-      - label: VG3R paper and ablations
-        url: https://arxiv.org/html/2611.28520
-      - label: VG3R code and model setup
-        url: https://github.com/KTH-RPL/VG3R
   - title: LongLive 2.0 in Reactor and SGLang
     text: 'Reactor hosts LongLive-2.0 as a real-time, multi-shot video API based on the released 5B checkpoint. SGLang integrates the model for text-to-video and image-to-video inference.'
     links:
