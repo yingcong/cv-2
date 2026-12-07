@@ -106,8 +106,8 @@ sections:
   - block: research-impact
     id: real-world-impact
     content:
-      title: 'Research in Practice'
-      intro: 'Where our research is used, from production tools and open-source software to teaching and health research.'
+      title: 'Research Impact'
+      intro: 'How our research is used and built on in products, open-source software, classrooms, health research, and creative practice.'
       links:
         - label: EnVision on GitHub
           url: https://github.com/EnVision-Research
@@ -146,6 +146,15 @@ sections:
               url: https://github.com/ubicomplab/rPPG-Toolbox/blob/main/main.py
             - label: CVPR challenge report
               url: https://openaccess.thecvf.com/content/CVPR2026W/SVC/papers/Zhu_SVC_2026_the_Second_Multimodal_Deception_Detection_Challenge_and_the_CVPRW_2026_paper.pdf#page=7
+
+        - label: Artistic experimentation
+          title: UniCalli in a Kyoto artist’s calligraphy experiments
+          text: 'Kyoto-based artist Stéphane Barbery (kuma) cited UniCalli and used it to explore how five characters could be rendered in 111 calligraphy styles.'
+          links:
+            - label: Explore the artist’s experiments
+              url: https://www.kumado.net/calligraphie/unicalli/
+            - label: Read the lab news
+              url: /post/2026-unicalli-artist/
 
   - block: markdown
     id: honors

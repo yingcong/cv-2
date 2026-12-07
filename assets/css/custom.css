@@ -32,6 +32,7 @@
 .impact-intro > p { margin: 0; color: #43564f; max-width: 59ch; }
 .impact-grid, .impact-links { list-style: none; margin: 0; padding: 0; }
 .impact-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .9rem; }
+.impact-grid > .impact-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .impact-card {
   display: flex;
   flex-direction: column;

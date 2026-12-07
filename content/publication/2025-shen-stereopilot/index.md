@@ -1,7 +1,7 @@
 ---
-# Public metadata: https://arxiv.org/abs/2512.16915
+# Preprint: https://arxiv.org/abs/2512.16915; venue updated after acceptance to the AAAI-27 Main Technical Track.
 title: "StereoPilot: Learning Unified and Efficient Stereo Conversion via Generative Priors"
-date: '2025-12-18'
+date: '2027-02-16'
 draft: false
 publishDate: '2025-12-18T00:00:00Z'
 authors:
@@ -16,10 +16,11 @@ authors:
 - "Xin Tao"
 - "admin"
 publication_types:
-- '3'
+- '1'
 abstract: ''
 featured: false
-publication: "*arXiv preprint arXiv:2512.16915*"
+archive_only: true
+publication: "*AAAI 2027*"
 url_pdf: https://arxiv.org/pdf/2512.16915
 links:
 - name: arXiv
