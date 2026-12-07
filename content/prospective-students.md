@@ -15,9 +15,8 @@ This also means that my expectations for students are different.
 If your main reason for applying to my group is one of the following, my group may not be the right fit:
 
 1. You mainly see the PhD as a stepping stone toward short-term industry compensation.
-2. You mainly want a PhD credential in order to pursue a conventional academic career.
-3. You mainly want to use the PhD years to accumulate internships and resume signals.
-4. You mainly want to publish many papers quickly and treat publication count as the central goal of doctoral training.
+2. You mainly want to use the PhD years to accumulate internships and resume signals.
+3. You mainly want to publish many papers quickly and treat publication count as the central goal of doctoral training.
 
 These goals are understandable, and there is nothing inherently wrong with them. They are simply not the direction I am currently most interested in supporting.
 
