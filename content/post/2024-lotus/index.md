@@ -27,6 +27,8 @@ This work is selected as the daily paper on Hugging Face upon release.
 
 [Comfy’s SD3.5 Large Depth workflow](https://comfy.org/hub/workflows/sd3-5-large-depth-45a8be9c1124/) uses our `lotus-depth-d-v1-1.safetensors` checkpoint to turn a reference image into a depth map. The workflow then uses that map to guide image generation, so the output can follow the reference image’s layout and perspective.
 
+[Comfy’s FLUX.1 Depth LoRA](https://comfy.org/hub/workflows/flux-1-depth-lora-85e7df4b564e/), [Qwen-Image InstantX Union ControlNet](https://comfy.org/hub/workflows/qwen-image-instantx-union-controlnet-9829786b38f5/), and [LTX-2 Depth to Video](https://comfy.org/hub/workflows/ltx-2-depth-to-video-011974792e13/) workflows also use the Lotus v1.1 depth checkpoint to guide image or video generation.
+
 For more information, please visit  [EnVision-Research GitHub repository](https://github.com/EnVision-Research/Lotus).
 
 

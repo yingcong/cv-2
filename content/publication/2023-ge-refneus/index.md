@@ -40,3 +40,7 @@ publication: '*Proceedings of the IEEE International Conference on Computer Visi
 #url_video: 'publication/chen-2020-homomorphic/video.mp4'
 
 ---
+
+## External research use
+
+The authors of [Glossy Object Reconstruction with Cost-effective Polarized Acquisition (CVPR 2025)](https://openaccess.thecvf.com/content/CVPR2025/papers/Wu_Glossy_Object_Reconstruction_with_Cost-effective_Polarized_Acquisition_CVPR_2025_paper.pdf#page=6) used the original Ref-NeuS implementation as a baseline for reconstruction from unpolarized images.

@@ -6,36 +6,6 @@ links:
   - label: 67+ repositories · 10K+ GitHub stars
     url: /post/2026-open-source-milestone/
 cases:
-  - title: Transparent video in Adobe Firefly
-    homepage: true
-    text: 'TransPixeler, developed with Adobe Research, contributed to generating transparent video for compositing in Firefly.'
-    links:
-      - label: How TransPixeler reached Firefly
-        url: /post/2024-transpixeler/
-      - label: Adobe’s transparency guide
-        url: https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-video/generate-videos-with-transparent-backgrounds.html
-  - title: Lotus in ComfyUI and NVIDIA workflows
-    text: 'ComfyUI supports Lotus natively, and NVIDIA’s GenAI Creator Toolkit uses it to estimate depth in its video-to-video workflow.'
-    links:
-      - label: ComfyUI workflow
-        url: https://comfy.org/hub/workflows/lotus-depth-439a815b15a0/
-      - label: NVIDIA toolkit
-        url: https://github.com/NVIDIA/NVIDIA-GenAI-Creator-Toolkit/blob/main/workflows/07-video-to-video/README.md
-  - title: LongLive 2.0 inference in SGLang
-    homepage: true
-    text: 'SGLang integrated LongLive 2.0 into its diffusion inference framework and documents how to serve it for text-to-video and image-to-video generation.'
-    links:
-      - label: SGLang deployment guide
-        url: https://docs.sglang.io/cookbook/diffusion/LongLive/LongLive-2.0
-      - label: Merged integration
-        url: https://github.com/sgl-project/sglang/pull/27639
-  - title: Kiss3DGen behind a National Games digital volunteer
-    text: 'Quwan used Kiss3DGen as one of the technologies behind Xiaole, a digital volunteer that answered visitors’ questions in the Guangzhou mini-program for China’s 15th National Games.'
-    links:
-      - label: Event coverage
-        url: https://www.thnet.gov.cn/thdt/mtjj/content/post_10538533.html
-      - label: Read the lab news
-        url: /post/2025-kiss3dgen/
   - title: Bloombook across HKUST(GZ) courses
     homepage: true
     text: 'Bloombook provides interactive tutorials and feedback for students in AIAA 5026, AIAA 3201, UFUG 1601, AIAA 2205, and UCUG 1002.'
@@ -44,13 +14,22 @@ cases:
         url: https://bloombook.cn/
       - label: AIAA 3201 syllabus
         url: https://infh.hkust-gz.edu.cn/wp-content/uploads/2026/02/Syllabus-AIAA3201-L01_25-26-Spring.pdf
-  - title: Benchmarking contactless sensing
-    text: 'PhysDrive is supported by rPPG-Toolbox and was used to test generalization to an unseen setting in the CVPR 2026 SVC Challenge.'
+  - title: Transparent video in Adobe Firefly
+    homepage: true
+    text: 'TransPixeler, developed with Adobe Research, contributed to generating transparent video for compositing in Firefly.'
     links:
-      - label: rPPG-Toolbox
-        url: https://github.com/ubicomplab/rPPG-Toolbox/blob/main/main.py
-      - label: CVPR challenge report
-        url: https://openaccess.thecvf.com/content/CVPR2026W/SVC/papers/Zhu_SVC_2026_the_Second_Multimodal_Deception_Detection_Challenge_and_the_CVPRW_2026_paper.pdf#page=7
+      - label: How TransPixeler reached Firefly
+        url: /post/2024-transpixeler/
+      - label: Adobe’s transparency guide
+        url: https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-video/generate-videos-with-transparent-backgrounds.html
+  - title: Kiss3DGen behind a National Games digital volunteer
+    homepage: true
+    text: 'Quwan used Kiss3DGen as one of the technologies behind Xiaole, a digital volunteer that answered visitors’ questions in the Guangzhou mini-program for China’s 15th National Games.'
+    links:
+      - label: Event coverage
+        url: https://www.thnet.gov.cn/thdt/mtjj/content/post_10538533.html
+      - label: Read the lab news
+        url: /post/2025-kiss3dgen/
   - title: UniCalli in a Kyoto artist’s calligraphy experiments
     homepage: true
     text: 'Kyoto-based artist Stéphane Barbery (kuma) cited UniCalli and used it to explore how five characters could be rendered in 111 calligraphy styles.'
@@ -59,3 +38,49 @@ cases:
         url: https://www.kumado.net/calligraphie/unicalli/
       - label: Read the lab news
         url: /post/2026-unicalli-artist/
+  - title: Lotus in ComfyUI and NVIDIA workflows
+    text: 'ComfyUI supports Lotus natively, and NVIDIA’s GenAI Creator Toolkit uses it to estimate depth in its video-to-video workflow.'
+    links:
+      - label: ComfyUI workflow
+        url: https://comfy.org/hub/workflows/lotus-depth-439a815b15a0/
+      - label: NVIDIA toolkit
+        url: https://github.com/NVIDIA/NVIDIA-GenAI-Creator-Toolkit/blob/main/workflows/07-video-to-video/README.md
+  - title: DVD weights in VG3R’s video-to-3D reconstruction
+    text: 'The VG3R team used the released DVD v1.1 LoRA weights to initialize reconstruction experiments and ran DVD separately as a video-depth baseline.'
+    links:
+      - label: VG3R paper and ablations
+        url: https://arxiv.org/html/2611.28520
+      - label: VG3R code and model setup
+        url: https://github.com/KTH-RPL/VG3R
+  - title: LongLive 2.0 in Reactor and SGLang
+    text: 'Reactor hosts LongLive-2.0 as a real-time, multi-shot video API based on the released 5B checkpoint. SGLang integrates the model for text-to-video and image-to-video inference.'
+    links:
+      - label: Reactor hosted API
+        url: https://www.reactor.inc/models/longlive-v2
+      - label: NVIDIA production serving report
+        url: https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/
+      - label: SGLang deployment guide
+        url: https://docs.sglang.io/cookbook/diffusion/LongLive/LongLive-2.0
+  - title: SDPose in ComfyUI pose workflows
+    text: 'ComfyUI supports SDPose natively. Its MiniMax H3 Fun ControlNet template uses SDPose to extract a skeleton from a reference video and guide the generated motion.'
+    links:
+      - label: Native SDPose nodes and templates
+        url: https://docs.comfy.org/tutorials/utility/pose-detection-sdpose
+      - label: MiniMax H3 workflow
+        url: https://docs.comfy.org/tutorials/video/minimax/minimax-h3-fun-controlnet
+  - title: LongLive in LongSANA, BoxWorld, and DreamX-World
+    text: 'LongSANA adapted LongLive’s long-sequence training and prompt recaching; BoxWorld initialized its renderer from LongLive; and DreamX-World adapted its long-rollout training approach without using its weights.'
+    links:
+      - label: LongSANA project
+        url: https://hanlab.mit.edu/projects/sana-video
+      - label: BoxWorld renderer initialization
+        url: https://arxiv.org/html/2610.36371
+      - label: DreamX-World training method
+        url: https://arxiv.org/html/2606.16993v1#S3.SS4
+  - title: Benchmarking contactless sensing
+    text: 'PhysDrive is supported by rPPG-Toolbox and was used to test generalization to an unseen setting in the CVPR 2026 SVC Challenge.'
+    links:
+      - label: rPPG-Toolbox
+        url: https://github.com/ubicomplab/rPPG-Toolbox/blob/main/main.py
+      - label: CVPR challenge report
+        url: https://openaccess.thecvf.com/content/CVPR2026W/SVC/papers/Zhu_SVC_2026_the_Second_Multimodal_Deception_Detection_Challenge_and_the_CVPRW_2026_paper.pdf#page=7
