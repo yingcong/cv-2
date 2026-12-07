@@ -1,7 +1,7 @@
 ---
 # Display name
 title: Ying-Cong Chen
-name_pronunciation: 陈颖聪
+name_zh: 陈颖聪
 
 # Full name (for SEO)
 first_name: Ying-Cong

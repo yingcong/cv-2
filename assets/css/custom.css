@@ -76,3 +76,23 @@
   .impact-grid { grid-template-columns: minmax(0,1fr); }
   .impact-card { padding: 1rem; }
 }
+
+/* Stack the two display names without ruby spacing or a forced wide line. */
+.homepage-biography .portrait-names {
+  display: grid;
+  justify-items: center;
+  gap: .5rem;
+  margin: 1.4rem 0 .95rem;
+  text-align: center;
+}
+.homepage-biography .portrait-name-en {
+  font-size: clamp(1.6rem, 4vw, 1.875rem);
+  line-height: 1.15;
+  font-weight: 750;
+}
+.homepage-biography .portrait-name-zh {
+  font-size: 1.05rem;
+  line-height: 1.4;
+  font-weight: 500;
+  color: #d3e9e2;
+}
