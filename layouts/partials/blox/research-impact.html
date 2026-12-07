@@ -1,18 +1,22 @@
-{{- $content := .wcBlock.content -}}
+{{- $archive := .wcBlock.content.archive -}}
+{{- $impact := site.Data.research_impact -}}
+{{- $cases := $impact.cases -}}
+{{- if not $archive -}}
+  {{- $cases = where $cases "homepage" true -}}
+{{- end -}}
 <div class="impact-examples" aria-labelledby="impact-heading">
   <div class="impact-intro">
-    <h2 id="impact-heading">{{ $content.title }}</h2>
-    <p>{{ $content.intro }}</p>
-    <ul class="impact-links impact-top-links" aria-label="EnVision research links">
-      {{ range $content.links }}
-        <li><a href="{{ .url }}">{{ .label }}</a></li>
-      {{ end }}
-    </ul>
+    {{ if $archive }}
+      <h1 id="impact-heading">{{ $impact.title }}</h1>
+    {{ else }}
+      <h2 id="impact-heading">{{ $impact.title }}</h2>
+    {{ end }}
+    <p>{{ $impact.intro }}</p>
   </div>
   <ul class="impact-grid" aria-label="Research impact examples">
-    {{ range $content.cases }}
+    {{ range $cases }}
       <li class="impact-card">
-        <h3>{{ .title }}</h3>
+        {{ if $archive }}<h2>{{ .title }}</h2>{{ else }}<h3>{{ .title }}</h3>{{ end }}
         <p class="impact-description">{{ .text }}</p>
         <ul class="impact-links" aria-label="Supporting links">
           {{ range .links }}
@@ -22,4 +26,14 @@
       </li>
     {{ end }}
   </ul>
+  <div class="impact-footer">
+    {{ if not $archive }}
+      <a class="impact-all-link" href="{{ "/research-impact/" | relURL }}">View all research impacts <span aria-hidden="true">→</span></a>
+    {{ end }}
+    <ul class="impact-links impact-top-links" aria-label="EnVision research links">
+      {{ range $impact.links }}
+        <li><a href="{{ .url }}">{{ .label }}</a></li>
+      {{ end }}
+    </ul>
+  </div>
 </div>

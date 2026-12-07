@@ -22,7 +22,7 @@
   color: #162622;
 }
 .impact-intro { margin-bottom: 1.5rem; }
-.impact-intro h2 {
+.impact-intro :is(h1,h2) {
   margin: 0 0 .55rem;
   font-size: clamp(1.7rem, 3vw, 2.15rem);
   font-weight: 750;
@@ -43,7 +43,7 @@
   padding: 1.15rem 1.25rem;
   background-color: #f7faf8;
 }
-.impact-card h3 {
+.impact-card :is(h2,h3) {
   font-size: 1.19rem;
   font-weight: 700;
   line-height: 1.26;
@@ -53,6 +53,20 @@
 .impact-links { display: flex; flex-wrap: wrap; gap: .25rem 1.05rem; align-items: baseline; font-size: .86rem; }
 .impact-card .impact-links { margin-top: auto; }
 .impact-top-links { margin-top: .85rem; }
+.impact-footer { margin-top: 1rem; }
+.impact-all-link {
+  display: inline-block;
+  border: 1px solid currentColor;
+  border-radius: .55rem;
+  color: #09634a;
+  padding: .52rem .85rem;
+  font-weight: 700;
+  font-size: .92rem;
+}
+.impact-all-link:hover { text-decoration: underline; text-underline-offset: .18em; }
+.impact-all-link:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.dark .impact-all-link { color: #a5e3c6; }
+
 .impact-links a {
   color: #09634a;
   font-weight: 650;
