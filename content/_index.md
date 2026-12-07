@@ -114,32 +114,42 @@ sections:
         - label: 67+ repositories · 10K+ GitHub stars
           url: /post/2026-open-source-milestone/
       cases:
-        - label: Creative tools
-          title: Transparent video in Adobe Firefly
+        - title: Transparent video in Adobe Firefly
           text: 'TransPixeler, developed with Adobe Research, contributed to generating transparent video for compositing in Firefly.'
           links:
             - label: How TransPixeler reached Firefly
               url: /post/2024-transpixeler/
             - label: Adobe’s transparency guide
               url: https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-video/generate-videos-with-transparent-backgrounds.html
-        - label: Open-source workflows
-          title: Lotus in ComfyUI and NVIDIA workflows
+        - title: Lotus in ComfyUI and NVIDIA workflows
           text: 'ComfyUI supports Lotus natively, and NVIDIA’s GenAI Creator Toolkit uses it to estimate depth in its video-to-video workflow.'
           links:
             - label: ComfyUI workflow
               url: https://comfy.org/hub/workflows/lotus-depth-439a815b15a0/
             - label: NVIDIA toolkit
               url: https://github.com/NVIDIA/NVIDIA-GenAI-Creator-Toolkit/blob/main/workflows/07-video-to-video/README.md
-        - label: Teaching
-          title: Bloom in the computer vision classroom
+        - title: LongLive 2.0 inference in SGLang
+          text: 'SGLang integrated LongLive 2.0 into its diffusion inference framework and documents how to serve it for text-to-video and image-to-video generation.'
+          links:
+            - label: SGLang deployment guide
+              url: https://docs.sglang.io/cookbook/diffusion/LongLive/LongLive-2.0
+            - label: Merged integration
+              url: https://github.com/sgl-project/sglang/pull/27639
+        - title: Kiss3DGen behind a National Games digital volunteer
+          text: 'Quwan used Kiss3DGen as one of the technologies behind Xiaole, a digital volunteer that answered visitors’ questions in the Guangzhou mini-program for China’s 15th National Games.'
+          links:
+            - label: Event coverage
+              url: https://www.thnet.gov.cn/thdt/mtjj/content/post_10538533.html
+            - label: Read the lab news
+              url: /post/2025-kiss3dgen/
+        - title: Bloom in the computer vision classroom
           text: 'Students use interactive tutorials aligned with the course and get feedback as they work through computer vision concepts.'
           links:
             - label: Explore Bloom
               url: https://bloombook.cn/
             - label: Course syllabus
               url: https://infh.hkust-gz.edu.cn/wp-content/uploads/2026/02/Syllabus-AIAA3201-L01_25-26-Spring.pdf
-        - label: Health research
-          title: Benchmarking contactless sensing
+        - title: Benchmarking contactless sensing
           text: 'PhysDrive is supported by rPPG-Toolbox and was used to test generalization to an unseen setting in the CVPR 2026 SVC Challenge.'
           links:
             - label: rPPG-Toolbox
@@ -147,8 +157,7 @@ sections:
             - label: CVPR challenge report
               url: https://openaccess.thecvf.com/content/CVPR2026W/SVC/papers/Zhu_SVC_2026_the_Second_Multimodal_Deception_Detection_Challenge_and_the_CVPRW_2026_paper.pdf#page=7
 
-        - label: Artistic experimentation
-          title: UniCalli in a Kyoto artist’s calligraphy experiments
+        - title: UniCalli in a Kyoto artist’s calligraphy experiments
           text: 'Kyoto-based artist Stéphane Barbery (kuma) cited UniCalli and used it to explore how five characters could be rendered in 111 calligraphy styles.'
           links:
             - label: Explore the artist’s experiments

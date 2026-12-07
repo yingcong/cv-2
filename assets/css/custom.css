@@ -43,13 +43,6 @@
   padding: 1.15rem 1.25rem;
   background-color: #f7faf8;
 }
-.impact-label {
-  font-size: .72rem;
-  color: #28634f;
-  letter-spacing: .075em;
-  text-transform: uppercase;
-  font-weight: 750;
-}
 .impact-card h3 {
   font-size: 1.19rem;
   font-weight: 700;
@@ -71,7 +64,7 @@
 .dark .impact-examples { color: #edf7f1; }
 .dark .impact-card { border-color: #344b42; background-color: #192821; }
 .dark :is(.impact-intro > p, .impact-description) { color: #c2d1c9; }
-.dark :is(.impact-links a, .impact-label) { color: #a5e3c6; }
+.dark .impact-links a { color: #a5e3c6; }
 @media (max-width: 700px) {
   .impact-examples { padding: 0 1rem; }
   .impact-grid { grid-template-columns: minmax(0,1fr); }
