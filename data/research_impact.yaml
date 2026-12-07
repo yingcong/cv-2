@@ -70,10 +70,3 @@ cases:
         url: https://arxiv.org/html/2610.36371
       - label: DreamX-World training method
         url: https://arxiv.org/html/2606.16993v1#S3.SS4
-  - title: Benchmarking contactless sensing
-    text: 'PhysDrive is supported by rPPG-Toolbox and was used to test generalization to an unseen setting in the CVPR 2026 SVC Challenge.'
-    links:
-      - label: rPPG-Toolbox
-        url: https://github.com/ubicomplab/rPPG-Toolbox/blob/main/main.py
-      - label: CVPR challenge report
-        url: https://openaccess.thecvf.com/content/CVPR2026W/SVC/papers/Zhu_SVC_2026_the_Second_Multimodal_Deception_Detection_Challenge_and_the_CVPRW_2026_paper.pdf#page=7
