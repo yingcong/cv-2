@@ -3,4 +3,7 @@
   {{ with (.Params.copyright.notice | default site.Params.footer.copyright.notice) }}
     <p class="text-center">{{ replace . "{year}" now.Year }}</p>
   {{ end }}
+  {{ if .IsHome }}
+    <p class="mx-auto mt-2 max-w-prose px-4 text-center text-xs leading-relaxed text-slate-600 dark:text-slate-400">A scheduled AI agent checks this site for updates. I review the content and correct inaccuracies when time permits.</p>
+  {{ end }}
 </footer>
