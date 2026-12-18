@@ -1,7 +1,7 @@
 ---
 # Metadata verified from https://arxiv.org/abs/2606.00828 on 2026-09-30.
-title: 'RoboStressBench: Benchmarking VLM Robustness to Physical Visual Stress in Embodied Scenes'
-date: '2026-05-30'
+title: "RoboStressBench: A Diagnostic Benchmark for Visual Stress in Embodied Scene Understanding"
+date: '2027-04-26'
 draft: false
 publishDate: '2026-05-30T00:00:00Z'
 authors:
@@ -20,12 +20,15 @@ authors:
 - Yinchuan Li
 - admin
 publication_types:
-- '3'
+- '1'
 abstract: ''
 featured: false
-publication: '*arXiv preprint arXiv:2606.00828*'
+archive_only: true
+publication: "*ICLR 2027*"
 url_pdf: https://arxiv.org/pdf/2606.00828
 links:
+- name: OpenReview
+  url: https://openreview.net/forum?id=1SqnHfZJja
 - name: arXiv
   url: https://arxiv.org/abs/2606.00828
 url_code: "https://github.com/YUEVII/RoboStressBench"
